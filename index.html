@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cờ Caro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cờ Caro</h1>
+        <div class="game-info">
+            <div class="player-info">Lượt: <span id="current-player">X</span></div>
+            <div class="button-container">
+                <button id="undo-button">Quay lại</button>
+                <button id="reset-button">Chơi lại</button>
+            </div>
+        </div>
+        <div id="board"></div>
+        <div id="game-result"></div>
+    </div>
+
+    <!-- Winner popup modal -->
+    <div id="winner-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Kết quả trò chơi</h2>
+            <p id="winner-message"></p>
+            <button id="play-again-button">Chơi lại</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
